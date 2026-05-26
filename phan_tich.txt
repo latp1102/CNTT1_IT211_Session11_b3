@@ -1,0 +1,5 @@
+lỗi 1: ko kiểm tra tồn kho mới nhẩt
+lỗi 2: cache dữ liệu product
+lỗi 3: giá sản phẩm thay đổi
+lỗi 4: product bị xóa
+lỗi 5: quantity <= 0
